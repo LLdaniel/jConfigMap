@@ -1,4 +1,7 @@
-# jConfigMap
+<h1 align="center">
+  <img src="assets/logo.png" width="40" height="40" alt="Logo">
+  jConfigMap
+</h1>
 ![jConfigMap Preview](assets/map.png "jConfig Preview")
 
 ## Purpose - geo referenced jTrainGraph
@@ -10,7 +13,7 @@ Now you can simply navigate the map in order to search for the correct _jTrainGr
 
 ## Run
 1. (optional) Create a python virtual environment: `pip -m venv /path/to/your/envs/jTrainGraph`
-2- (optinal) Activate environment `source /path/to/your/envs/jTrainGraph/bin/activate`
+2. (optinal) Activate environment `source /path/to/your/envs/jTrainGraph/bin/activate`
 3. Install `python` packages with: `pip install -r requirements.txt`
 4. Start a local `http` server with: `python -m http.server 8000`
 5. Put _jTrainGraph_ files into `graphs` directory
