@@ -62,7 +62,7 @@ async function loadPOIs() {
                 layer.bindPopup(`
                     <b>${poi.railway_ref}</b><br>
                     ${poi.fpl_file || ""}<br></br>
-                    <a href="${poi.file}" download>⤓ jTrainGraph</a>
+                    <a href="${poi.fpl_file}" download>⤓ jTrainGraph</a>
                 `);
             }
         }).addTo(map);
