@@ -1,7 +1,8 @@
 <h1 align="center">
-  <img src="assets/logo.png" width="40" height="40" alt="Logo">
+  <img src="assets/logo.png" width="100" height="100" alt="Logo">
   jConfigMap
 </h1>
+
 ![jConfigMap Preview](assets/map.png "jConfig Preview")
 
 ## Purpose - geo referenced jTrainGraph
