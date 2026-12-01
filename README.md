@@ -18,7 +18,8 @@ Now you can simply navigate the map in order to search for the correct _jTrainGr
 3. Install `python` packages with: `pip install -r requirements.txt`
 4. Start a local `http` server with: `python -m http.server 8000`
 5. Put _jTrainGraph_ files into `graphs` directory
-6. Access the map in your browser on URL: http://localhost:8000/jConfigMap.html
+6. Start watchdog upon `graphs` directory with: `python parsing.py`
+7. Access the map in your browser on URL: http://localhost:8000/jConfigMap.html
 
 ## Technical details
 The map is powered by plain _JavaScript_ and _html_/_css_. Backend work for parsing `.fpl` files, fetching geo information and gep tagging is done in _python_.
